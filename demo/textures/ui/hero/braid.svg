@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="12" viewBox="0 0 412 12">
+  <defs>
+    <linearGradient id="leather" x1="0" y1="1" x2="0.35" y2="0">
+      <stop stop-color="#150000"/>
+      <stop offset=".32" stop-color="#220100"/>
+      <stop offset=".55" stop-color="#2b0100"/>
+      <stop offset=".7" stop-color="#510b05"/>
+      <stop offset="1" stop-color="#280100"/>
+    </linearGradient>
+    <pattern id="twist" width="10" height="12" patternUnits="userSpaceOnUse">
+      <g fill="url(#leather)" stroke="#170000" stroke-width=".6">
+        <path d="M-7 4Q-4 1 1 4L7 8Q3 11-2 7Z"/>
+        <path d="M3 4Q6 1 11 4L17 8Q13 11 8 7Z"/>
+      </g>
+    </pattern>
+  </defs>
+  <rect x="1" y="4" width="410" height="5" rx="2.5" fill="#170000"/>
+  <path d="M0 6L5 2H407L412 6L407 10H5Z" fill="url(#twist)"/>
+  <path d="M206 0L212 6L206 12L200 6Z" fill="#2b0100" stroke="#170000"/>
+  <path d="M206 1L211 6L206 11L201 6Z" stroke="#510b05" stroke-width="1.4" fill="none"/>
+  <path d="M206 4L208 6L206 8L204 6Z" fill="#170000"/>
+</svg>

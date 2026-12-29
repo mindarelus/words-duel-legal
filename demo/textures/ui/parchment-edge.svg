@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 852 506" preserveAspectRatio="none">
+  <defs>
+    <!-- Keep the roughness on the rim, clear of the writing. -->
+    <filter id="scorch" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".068" numOctaves="4" seed="3" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="16" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="smoke"><feGaussianBlur stdDeviation="5"/></filter>
+    <path id="rim" fill-rule="evenodd" d="
+      M-30 -30H882V536H-30Z
+      M14 19 Q40 10 103 14 T215 12 L246 17 268 13
+      Q331 10 382 14 L432 13 446 18 452 15 509 12
+      Q590 17 651 12 L714 15 723 20 745 14 Q804 17 836 12
+      L839 57 834 91 839 136 836 176 840 208 833 223 837 242
+      Q842 296 835 339 L839 397 834 423 839 464 835 490
+      Q791 496 754 490 L679 495 649 492 627 494 609 484 587 489
+      Q532 496 467 492 L394 494 378 490 334 494 272 491 213 493
+      L196 489 185 481 167 489 140 492 Q56 496 16 488
+      L12 449 17 397 13 370 15 354 12 315 19 296 14 287
+      Q10 236 15 202 L12 153 18 129 13 110 16 61Z"/>
+  </defs>
+  <g filter="url(#scorch)" stroke-linejoin="round">
+    <use href="#rim" fill="#502109" stroke="#a7490f" stroke-width="14" opacity=".6" filter="url(#smoke)"/>
+    <use href="#rim" fill="#3c1608" stroke="#8f4113" stroke-width="5"/>
+    <use href="#rim" fill="#1e0c05" stroke="#592408" stroke-width="2"/>
+  </g>
+</svg>
